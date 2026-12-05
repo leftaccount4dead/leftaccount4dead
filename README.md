@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # 𝕽𝖊𝖆𝖑 𝕮𝖊𝖑𝖊𝖇𝖗𝖎𝖙𝖞
 
