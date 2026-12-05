@@ -1,5 +1,4 @@
-<div align="center">
-
+ <div align="center">
 
 # 𝕽𝖊𝖆𝖑 𝕮𝖊𝖑𝖊𝖇𝖗𝖎𝖙𝖞
 ` bipolarfedd `
@@ -27,24 +26,69 @@
 
 <br>
 
-<sub>Python · JavaScript · Go · Linux · whatever else I feel like messing with</sub>
+<sub>Python · JavaScript · TypeScript · Go · Linux · AI · whatever else I feel like messing with</sub>
 
 ---
 
 ### `> currently messing with`
 
-AI / tooling / automation / web / linux
+- Linux customization & system optimization
+- Local AI / LLMs and coding assistants
+- Automation, bots & tooling
+- Full-stack web development
+- Cybersecurity & virtual machines
+- Open-source projects and random experiments
+
+---
+
+### `> daily environment`
+
+**OS:** CachyOS (Arch Linux)
+
+**Interests:** Linux customization, performance tuning, desktop environments, terminal tooling, and system optimization.
+
+**Tools:** Git, GitHub, VS Code, Ollama, OpenCode, Docker, Steam
 
 ---
 
 ### `> stack`
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,linux,kali,git,github,bash,nodejs,nextjs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,bash,nodejs,nextjs,react,linux,arch,git,github,docker,vscode&theme=dark" />
+
+---
+
+### `> interests`
+
+<img src="https://img.shields.io/badge/Linux-CachyOS-1793D1?style=flat-square&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-Local%20LLMs-black?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Automation-Tools-555555?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web-Development-555555?style=flat-square&logo=webstorm&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open%20Source-Contributor-black?style=flat-square&logo=github&logoColor=white"/>
+
+---
 
 ### `> projects`
 
 *projects, experiments, and things that started as an idea.*
 
+- **bipolarfedd** — Personal website, experiments and integrations.
+- **Seiku** — Discord bot and web platform.
+- **Nuke Forge** — GitHub automation and project tooling.
+
 ---
+
+### `> github`
+
+<a href="https://github.com/leftaccount4dead">
+  <img src="https://github-readme-stats.vercel.app/api?username=leftaccount4dead&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999&icon_color=ffffff" />
+</a>
+
+<a href="https://github.com/leftaccount4dead">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leftaccount4dead&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999" />
+</a>
+
+---
+
+<sub>probably starting another project instead of finishing the last one.</sub>
 
 </div>
