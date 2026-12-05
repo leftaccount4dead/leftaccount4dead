@@ -53,7 +53,7 @@
 
 ### `> stack`
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,bash,nodejs,nextjs,react,linux,arch,git,github,docker,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,go,html,css,bash,nodejs,nextjs,react,linux,git,github,vscode&theme=dark" />
 
 ---
 
@@ -71,9 +71,8 @@
 
 *projects, experiments, and things that started as an idea.*
 
-- **bipolarfedd** — Personal website, experiments and integrations.
-- **Seiku** — Discord bot and web platform.
-- **Nuke Forge** — GitHub automation and project tooling.
+- **bipolarfedd.xyz** — Personal website, experiments and integrations.
+- **seiku.bot** — Discord bot and web platform.
 
 ---
 
