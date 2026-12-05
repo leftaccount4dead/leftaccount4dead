@@ -1,26 +1,33 @@
 <div align="center">
 
+
 # 𝕽𝖊𝖆𝖑 𝕮𝖊𝖑𝖊𝖇𝖗𝖎𝖙𝖞
+` bipolarfedd `
 
-`bipolarfedd`
-
-
-
----
-
-\<a href="[https://discord.com/users/1474837366094172281](https://discord.com/users/1474837366094172281)">   \<img align="center" src="[https://lanyard.kyrie25.dev/api/1474837366094172281?waveColor=222&waveSpotifyColor=212121&gradient=fff&borderRadius=25px&bg=000&animatedDecoration=false&hideNameplate=false&hideTimestamp=true&hideBadges=false&hideActivity=false&hideProfile=false&showDisplayName=false](https://lanyard.kyrie25.dev/api/1474837366094172281?waveColor=222\&waveSpotifyColor=212121\&gradient=fff\&borderRadius=25px\&bg=000\&animatedDecoration=false\&hideNameplate=false\&hideTimestamp=true\&hideBadges=false\&hideActivity=false\&hideProfile=false\&showDisplayName=false)"/> \</a>
-
-\<br>\<br>
-
-\<a href="[https://t.me/bipolarfeddd](https://t.me/bipolarfeddd)"> \<img src="[https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a> \<a href="[https://discord.com/users/1474837366094172281](https://discord.com/users/1474837366094172281)"> \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" /> \</a>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Roboto+Mono&weight=500&size=22&pause=1500&color=FFFFFF&center=true&vCenter=true&width=650&lines=not+everything+needs+an+explanation;building+something+out+of+nothing;probably+working+on+something;just+another+side+project)](https://git.io/typing-svg)
 
 ---
 
-\<sub>somewhere between breaking things and making them work.\</sub>
+<a href="https://discord.com/users/1474837366094172281">
+  <img align="center" src="https://lanyard.kyrie25.dev/api/1474837366094172281?waveColor=222&waveSpotifyColor=212121&gradient=fff&borderRadius=25px&bg=000&animatedDecoration=false&hideNameplate=false&hideTimestamp=true&hideBadges=false&hideActivity=false&hideProfile=false&showDisplayName=false"/>
+</a>
 
-\<br>
+<br><br>
 
-\<sub>Python · JavaScript · Go · Linux · whatever else I feel like messing with\</sub>
+<a href="https://t.me/bipolarfeddd">
+<img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+<a href="https://discord.com/users/1474837366094172281">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+</a>
+
+---
+
+<sub>somewhere between breaking things and making them work.</sub>
+
+<br>
+
+<sub>Python · JavaScript · Go · Linux · whatever else I feel like messing with</sub>
 
 ---
 
@@ -32,7 +39,7 @@ AI / tooling / automation / web / linux
 
 ### `> stack`
 
-\<img src="[https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,linux,arch,git,github,bash,nodejs,nextjs&theme=dark](https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,linux,arch,git,github,bash,nodejs,nextjs\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,go,html,css,cpp,linux,arch,git,github,bash,nodejs,nextjs&theme=dark" />
 
 ### `> projects`
 
@@ -40,4 +47,4 @@ AI / tooling / automation / web / linux
 
 ---
 
-\</div>
+</div>
